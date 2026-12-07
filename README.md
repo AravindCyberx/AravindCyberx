@@ -2,7 +2,7 @@
 
 ### 🔐 Cybersecurity Enthusiast | Security Research | Penetration Testing
 
-![OCSP Training](https://img.shields.io/badge/OSCP-Training%20Completed-00C853?style=for-the-badge)
+![OCSP Training](https://img.shields.io/badge/OCSP-Training%20Completed-00C853?style=for-the-badge)
 ![Cybersecurity](https://img.shields.io/badge/Focus-Cybersecurity-00A86B?style=for-the-badge)
 ![Linux](https://img.shields.io/badge/Environment-Linux-2E7D32?style=for-the-badge&logo=linux&logoColor=white)
 
