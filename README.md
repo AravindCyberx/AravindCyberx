@@ -15,7 +15,7 @@ I enjoy exploring technologies, understanding security concepts, and developing 
 ## 🎓 Education & Training
 
 - 🎓 **Bachelor of Science in Computer Science**
-- 🔐 **OSCP Training – Completed**
+- 🔐 **OCSP Training – Completed**
 
 ---
 
